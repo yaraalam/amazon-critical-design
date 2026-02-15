@@ -4,26 +4,29 @@
 	font-family: Arial;
 }
 .backgroundImage {
-	background-image: url(../img/wrench.png);
-	width: 400px;
-	height: 400px;
+	background-image: url(../img/amazonapp.png);
+	width: 500px;
+	height: 500px;
 	margin: 64px auto;
+	border-radius: 50px;
 }
 .backgroundImage:hover {
-	background-image: url(../img/clock.png);
-	cursor: crosshair;
+	background-image: url(../img/burningmoney.png);
+	cursor: help;
 }
 .backgroundImage:hover {
-	background-image: url(../img/clock.png);
-	cursor: crosshair;
+	background-image: url(../img/burningmoney.png);
+	cursor: help;
 }
 body {
-	background-color: #FBD914;
-	font-family: Arial, Helvetica, sans-serif;
+	background-color: #F2F2F2;
+	font-family: "Times New Roman", Times, serif;
+	margin-top: 115px;
 }
 h1 {
-	color: black;
+	color: #146EB4;
 	font-size: 48px;
+	margin-bottom: 1px;
 	text-align: center;
 }
 .text {
@@ -38,13 +41,15 @@ h1 {
 	vertical-align: middle;
 }
 h2 {
-	color: #0058AB;
-	font-size: 40px;
-	text-align: left;
-  	font-family: "Jost", sans-serif;
-  	font-optical-sizing: auto;
-  	font-weight: <weight>;
-  	font-style: normal;
+	color: #FF9900;
+	font-size: 35px;
+	text-align: center;
+	margin-top: 1px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
 }
 h3 {
 	font-size: 16px;
@@ -52,9 +57,9 @@ h3 {
 }
 h3 a:link,
 h3 a:visited {
-	color: #0058AB;
+	color: black;
 	text-decoration: none;
 }
 h3 a:hover {
-	color:white;
+	color: #FF9900;
 }
